@@ -1,0 +1,1 @@
+yes human!tale (unreleased version) is related to friend chat,they have the same creator
