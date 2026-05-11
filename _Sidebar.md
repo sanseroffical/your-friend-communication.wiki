@@ -1,1 +1,1 @@
-i should add something. meh.
+welcome to the wiki.
